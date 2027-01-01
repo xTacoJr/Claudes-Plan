@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "donutpaypopup",
+  "version": "1.0.0",
+  "name": "Donut Pay Popup",
+  "environment": "client",
+  "entrypoints": { "client": ["popup.PayPopup"] },
+  "depends": { "fabricloader": ">=0.20.1", "minecraft": "~26.3", "java": ">=25", "fabric-api": "*" }
+}
