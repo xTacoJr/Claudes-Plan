@@ -35,7 +35,7 @@ public class PayPopup implements ClientModInitializer {
             if (m.matches()) queue.add(new Payment(m.group(1), m.group(2)));
         });
 
-        HudElementRegistry.addLast(Identifier.fromNamespaceAndPath("donutpaypopup", "popup"), this::draw);
+                HudElementRegistry.addLast(Identifier.fromNamespaceAndPath("donutpaypopup", "popup"), (graphics, delta) -> draw(graphics));
 
         ClientCommandRegistrationCallback.EVENT.register((dispatcher, access) ->
                 dispatcher.register(ClientCommands.literal("paytest").executes(c -> {
